@@ -1,4 +1,4 @@
-
+vip XMind for Windows Addon | custom-icons + search-functionality offers the most advanced XMind for Windows addon, with custom-icons and search-functionality. Ideal for Windows
 
 
 
